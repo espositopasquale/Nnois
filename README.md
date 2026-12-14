@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="nnois-wordmark-black.svg" alt="Nnois" width="520">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/nnois-logo-dark-ui.png">
+    <img src="brand/nnois-logo-light-ui.png" alt="Nnois" width="322">
+  </picture>
 </p>
 
 <p align="center">
@@ -28,7 +31,7 @@ Pronounced **/nɔɪz/** — *noise*.
 
 The name deliberately evokes the apparent noise of an unfamiliar language: unfamiliar words, unfamiliar spellings, and unfamiliar forms. Nnois turns that apparent noise into measurable patterns of similarity.
 
-The current wordmark uses interwoven orthographic signals converging on a shared meaning. The original [VHS artwork](Nnois_VHS.png) remains part of the project archive and is preserved alongside the new identity.
+The README uses the official logo variants for dark and light interfaces. Older wordmarks and the original [VHS artwork](old/Nnois_VHS.png) are retained in this repository's archive.
 
 **From unfamiliar words to recognizable patterns.  
 From recognizable patterns to understanding.  
